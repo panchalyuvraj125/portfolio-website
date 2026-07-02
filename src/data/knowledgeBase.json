@@ -1,0 +1,12 @@
+{
+  "about": "I am Yuvraj Vasant Panchal, a first-year Computer Science and Engineering student specializing in AI & Machine Learning at SVKM's Shri Bhagubhai Mafatlal Polytechnic and College of Engineering, Mumbai.",
+  "skills": "My skills include Programming (C, C++, Python, SQL), Frontend (HTML, CSS, Tailwind, React, Next.js), Backend (Node.js, Django, Flask), Database (MySQL, PostgreSQL, Firebase), AI (TensorFlow, PyTorch, Ollama, OpenAI API, Gemini API), Tools (Git, GitHub, VS Code, Figma, Antigravity), and Cloud (AWS, Google Cloud).",
+  "projects": "I am currently working on various AI applications, full-stack web development projects, and machine learning solutions. My portfolio projects are 'Coming Soon'.",
+  "education": "I am currently pursuing a Bachelor of Technology in Computer Science & Engineering (AI & ML) at SVKM's Shri Bhagubhai Mafatlal Polytechnic and College of Engineering, expecting to graduate in 2029.",
+  "contact": "You can reach me via email at panchalyuvraj125@gmail.com, or find me on LinkedIn and GitHub. I'm based in Mumbai, India.",
+  "certifications": "I am working on certifications from Google, Microsoft, AICTE, and Udemy.",
+  "roadmap": "For an AI Engineer roadmap, I suggest: 1. Python & Math 2. Machine Learning basics (scikit-learn) 3. Deep Learning (PyTorch/TensorFlow) 4. NLP & LLMs (Transformers, LangChain, Ollama) 5. MLOps.",
+  "project_ideas": "Here are some AI project ideas: 1. A personal AI tutor using RAG 2. Real-time emotion detection web app 3. Autonomous research agent 4. Smart expense tracker with categorization.",
+  "hello": "Hello! I am Yuvraj's AI Assistant. How can I help you today? You can ask me about his skills, education, projects, contact info, or even ask for AI project ideas and career roadmaps!",
+  "default": "I'm sorry, I don't have specific information on that. I am a static AI assistant trained on Yuvraj's portfolio. Try asking about his 'skills', 'education', 'contact', 'projects', or 'roadmap'!"
+}
